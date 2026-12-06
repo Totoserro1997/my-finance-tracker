@@ -1,0 +1,6 @@
+{
+  "appId": "com.totoserro.myfinancetracker",
+  "appName": "My Finance Tracker",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
